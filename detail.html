@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Detail Produk — Maison Reine</title>
+  <title>Detail Produk · Maison Reine</title>
 
   <link rel="icon" type="image/png" href="assets/images/logo-clean.png" />
 
@@ -17,7 +17,7 @@
 
 <!-- Top Announcement Bar -->
   <div class="top-announcement">
-    Welcome to Maison Reine — The Art of Quiet Luxury
+    Welcome to Maison Reine · The Art of Quiet Luxury
   </div>
 
   <!-- Header -->
@@ -248,11 +248,11 @@
       if (!product) {
         mainEl.style.display = 'none';
         emptyEl.style.display = 'block';
-        document.title = 'Produk Tidak Ditemukan — Maison Reine';
+        document.title = 'Produk Tidak Ditemukan · Maison Reine';
         return;
       }
 
-      document.title = product.name + ' — Maison Reine';
+      document.title = product.name + ' · Maison Reine';
       document.getElementById('detail-crumb-name').textContent = product.name;
       document.getElementById('detail-img').src = product.image;
       document.getElementById('detail-img').alt = product.name;

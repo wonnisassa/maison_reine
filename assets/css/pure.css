@@ -1538,6 +1538,10 @@ body {
   color: #4a4a4a;
 }
 
+.journal-post-body a {
+  color: #111111;
+}
+
 .post-lead {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 21px !important;

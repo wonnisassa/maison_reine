@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Checkout — Maison Reine</title>
+  <title>Checkout · Maison Reine</title>
 
   <link rel="icon" type="image/png" href="assets/images/logo-clean.png" />
 
@@ -17,7 +17,7 @@
 
 <!-- Top Announcement Bar -->
   <div class="top-announcement">
-    Welcome to Maison Reine — The Art of Quiet Luxury
+    Welcome to Maison Reine · The Art of Quiet Luxury
   </div>
 
   <!-- Header -->
@@ -273,7 +273,7 @@
     }
 
     function orderLines() {
-      return groupedCart().map((g) => g.qty + 'x ' + g.name + ' — ' + window.formatRp(g.price * g.qty));
+      return groupedCart().map((g) => g.qty + 'x ' + g.name + ' · ' + window.formatRp(g.price * g.qty));
     }
 
     document.addEventListener('DOMContentLoaded', () => {

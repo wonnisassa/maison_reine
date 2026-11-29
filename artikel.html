@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Artikel — Maison Reine</title>
+  <title>Artikel · Maison Reine</title>
 
   <link rel="icon" type="image/png" href="assets/images/logo-clean.png" />
 
@@ -214,11 +214,11 @@
       if (!article) {
         mainEl.style.display = 'none';
         emptyEl.style.display = 'block';
-        document.title = 'Artikel Tidak Ditemukan — Maison Reine';
+        document.title = 'Artikel Tidak Ditemukan · Maison Reine';
         return;
       }
 
-      document.title = article.title + ' — Maison Reine';
+      document.title = article.title + ' · Maison Reine';
       document.getElementById('article-crumb').textContent = article.title;
       document.getElementById('article-tag').textContent = article.tag;
       document.getElementById('article-title').textContent = article.title;
