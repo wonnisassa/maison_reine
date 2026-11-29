@@ -70,6 +70,11 @@
         <div class="journal-post-body" id="article-body"></div>
       </article>
 
+      <section class="related-section shop-look-section" id="shop-look" style="display: none;">
+        <h2 class="related-title">Shop the Look</h2>
+        <div class="products-grid shop-look-grid" id="shop-look-grid"></div>
+      </section>
+
       <section class="related-section">
         <h2 class="related-title">Artikel Lainnya</h2>
         <div class="journal-grid" id="related-grid"></div>
@@ -199,6 +204,7 @@
   </a>
 
   <script src="assets/js/articles.js"></script>
+  <script src="assets/js/products.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const params = new URLSearchParams(window.location.search);
@@ -221,6 +227,26 @@
       cover.src = article.image;
       cover.alt = article.alt;
       document.getElementById('article-body').innerHTML = article.body;
+
+      const shopLook = document.getElementById('shop-look');
+      const shopGrid = document.getElementById('shop-look-grid');
+      const lookProducts = window.findProduct
+        ? (article.products || []).map((slug) => window.findProduct(slug)).filter(Boolean)
+        : [];
+      if (lookProducts.length) {
+        shopGrid.innerHTML = lookProducts.map((p) => (
+          '<div class="product-card">' +
+            '<div class="product-image-box">' +
+              '<a class="product-img-link" href="detail.html?produk=' + p.slug + '"><img src="' + p.image + '" alt="' + p.name.replace(/"/g, '&quot;') + '" class="product-img" /></a>' +
+            '</div>' +
+            '<div class="product-meta">' +
+              '<a href="detail.html?produk=' + p.slug + '" class="product-name">' + p.name + '</a>' +
+              '<span class="product-price">' + window.formatRp(p.price) + '</span>' +
+            '</div>' +
+          '</div>'
+        )).join('');
+        shopLook.style.display = 'block';
+      }
 
       const related = window.MAISON_ARTICLES.filter((a) => a.slug !== article.slug);
       document.getElementById('related-grid').innerHTML = related.map((a) => (
