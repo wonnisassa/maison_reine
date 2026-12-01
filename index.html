@@ -192,46 +192,28 @@
         <p class="collection-subtitle">Style Stories &bull; From the Journal</p>
       </div>
 
-      <div class="journal-grid">
-      <article class="journal-card">
-        <a href="artikel.html?artikel=one-blazer-three-moods" class="journal-card-link">
-          <div class="journal-img-wrap">
-            <img src="assets/images/journal-mix-blazer.png" alt="One Blazer, Three Moods with Maison Reine" class="journal-img" />
+      <div class="look-feature">
+        <div class="look-hero">
+          <img src="assets/images/mix-look-one-blazer.jpg" alt="One Blazer, Three Moods — Ivory Tweed Cropped Blazer, Ivory Satin Bow Blouse, dan Luna Flow Skirt" class="look-hero-img" />
+          <div class="look-hero-text">
+            <span class="look-hero-tag">Mix &amp; Match &middot; Style Guide</span>
+            <h3 class="look-hero-title">One Blazer, Three Moods</h3>
+            <p class="look-hero-sub">The Ivory Tweed Cropped Blazer anchors a soft daytime look, a sharp boardroom silhouette, and an evening ensemble.</p>
+            <button type="button" class="look-hero-btn" onclick="shopThisLook()">Shop This Look</button>
           </div>
-          <div class="journal-body">
-            <span class="journal-card-tag">Mix &amp; Match &middot; Style Guide</span>
-            <h3 class="journal-title">One Blazer, Three Moods</h3>
-            <p class="journal-card-excerpt">One blazer, three moods. The Ivory Tweed Cropped Blazer anchors a soft daytime look, a sharp boardroom silhouette, and an evening ensemble. Proof that quiet luxury is built on pieces that work three times as hard.</p>
-            <span class="journal-read-more">Baca selengkapnya &rarr;</span>
+        </div>
+        <div class="look-items">
+          <div class="look-items-head">
+            <span class="look-items-title">In this look</span>
+            <span class="look-items-total">Total Rp1.800.000</span>
           </div>
-        </a>
-      </article>
-      <article class="journal-card">
-        <a href="artikel.html?artikel=east-meets-west" class="journal-card-link">
-          <div class="journal-img-wrap">
-            <img src="assets/images/journal-mix-east-west.png" alt="East Meets West with Maison Reine" class="journal-img" />
-          </div>
-          <div class="journal-body">
-            <span class="journal-card-tag">Mix &amp; Match &middot; Style Guide</span>
-            <h3 class="journal-title">East Meets West</h3>
-            <p class="journal-card-excerpt">East meets West in a single silhouette. The Crimson Peony Kimono Dress layers Japanese grace over Western tailoring, and the result is a look that belongs to both worlds at once.</p>
-            <span class="journal-read-more">Baca selengkapnya &rarr;</span>
-          </div>
-        </a>
-      </article>
-      <article class="journal-card">
-        <a href="artikel.html?artikel=from-day-to-gala" class="journal-card-link">
-          <div class="journal-img-wrap">
-            <img src="assets/images/journal-mix-day-gala.png" alt="From Day to Gala with Maison Reine" class="journal-img" />
-          </div>
-          <div class="journal-body">
-            <span class="journal-card-tag">Mix &amp; Match &middot; Style Guide</span>
-            <h3 class="journal-title">From Day to Gala</h3>
-            <p class="journal-card-excerpt">One gown, two worlds. The Midnight Siren Gown moves from a soft daytime entrance to a full gala moment with nothing more than a change of layer.</p>
-            <span class="journal-read-more">Baca selengkapnya &rarr;</span>
-          </div>
-        </a>
-      </article>
+          <ul class="look-items-list">
+            <li><a href="detail.html?produk=ivory-tweed-cropped-blazer">Ivory Tweed Cropped Blazer</a><span>Rp700.000</span></li>
+            <li><a href="detail.html?produk=ivory-satin-bow-blouse">Ivory Satin Bow Blouse</a><span>Rp600.000</span></li>
+            <li><a href="detail.html?produk=luna-flow-skirt">Luna Flow Skirt</a><span>Rp500.000</span></li>
+          </ul>
+          <a href="artikel.html?artikel=one-blazer-three-moods" class="look-items-story">Baca ceritanya &rarr;</a>
+        </div>
       </div>
 
       <div class="collection-footer">
@@ -438,6 +420,25 @@
 
       if (toast) {
         toastText.textContent = `${name} added to cart!`;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2500);
+      }
+    }
+
+    function shopThisLook() {
+      const look = [
+        { name: 'Ivory Tweed Cropped Blazer', price: 700000 },
+        { name: 'Ivory Satin Bow Blouse', price: 600000 },
+        { name: 'Luna Flow Skirt', price: 500000 }
+      ];
+      look.forEach((item) => {
+        cart.push({ name: item.name, price: item.price, date: new Date().toISOString() });
+      });
+      localStorage.setItem('maison_reine_cart', JSON.stringify(cart));
+      updateCartUI();
+
+      if (toast) {
+        toastText.textContent = 'One Blazer, Three Moods added to cart!';
         toast.classList.add('show');
         setTimeout(() => toast.classList.remove('show'), 2500);
       }
