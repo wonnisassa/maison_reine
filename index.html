@@ -216,6 +216,28 @@
         </div>
       </div>
 
+      <div class="look-feature">
+        <div class="look-hero">
+          <img src="assets/images/mix-look-crimson-muse.jpg" alt="Crimson Muse — Crimson Empress Cheongsam Set dan Noir Single-Button Blazer" class="look-hero-img" />
+          <div class="look-hero-text">
+            <span class="look-hero-tag">Mix &amp; Match &middot; Style Guide</span>
+            <h3 class="look-hero-title">Crimson Muse</h3>
+            <p class="look-hero-sub">A crimson cheongsam meets a sharp noir blazer. The Crimson Empress Cheongsam Set, tailored for the present — tradition, worn her way.</p>
+            <button type="button" class="look-hero-btn" onclick="shopThisLookCrimson()">Shop This Look</button>
+          </div>
+        </div>
+        <div class="look-items">
+          <div class="look-items-head">
+            <span class="look-items-title">In this look</span>
+            <span class="look-items-total">Total Rp1.600.000</span>
+          </div>
+          <ul class="look-items-list">
+            <li><a href="detail.html?produk=crimson-empress-cheongsam-set">Crimson Empress Cheongsam Set</a><span>Rp900.000</span></li>
+            <li><a href="detail.html?produk=noir-single-button-blazer">Noir Single-Button Blazer</a><span>Rp700.000</span></li>
+          </ul>
+        </div>
+      </div>
+
       <div class="collection-footer">
         <a href="journal.html" class="btn-explore-collection">Lihat Semua Artikel</a>
       </div>
@@ -519,6 +541,24 @@ function slideBestSeller(dir) {
 
       if (toast) {
         toastText.textContent = 'One Blazer, Three Moods added to cart!';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2500);
+      }
+    }
+
+    function shopThisLookCrimson() {
+      const look = [
+        { name: 'Crimson Empress Cheongsam Set', price: 900000 },
+        { name: 'Noir Single-Button Blazer', price: 700000 }
+      ];
+      look.forEach((item) => {
+        cart.push({ name: item.name, price: item.price, date: new Date().toISOString() });
+      });
+      localStorage.setItem('maison_reine_cart', JSON.stringify(cart));
+      updateCartUI();
+
+      if (toast) {
+        toastText.textContent = 'Crimson Muse added to cart!';
         toast.classList.add('show');
         setTimeout(() => toast.classList.remove('show'), 2500);
       }
