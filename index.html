@@ -221,6 +221,80 @@
       </div>
     </div>
 
+    <div class="collection-block" id="best-seller">
+      <div class="collection-header">
+        <h2 class="collection-title">Best Seller</h2>
+        <p class="collection-subtitle">Most Loved &bull; Customer Favorites</p>
+      </div>
+
+      <div class="bs-slider-wrap">
+        <button type="button" class="bs-arrow prev" aria-label="Sebelumnya" onclick="slideBestSeller(-1)">&#8249;</button>
+        <div class="bs-slider" id="best-seller-slider">
+          <article class="bs-card">
+            <a href="detail.html?produk=noir-elegance-dress" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="assets/images/prod-noir-elegance.jpg" alt="Noir Elegance Dress" class="bs-img" /></div>
+              <h3 class="bs-name">Noir Elegance Dress</h3>
+              <p class="bs-price">Rp850.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=midnight-grace-dress" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="assets/images/prod-midnight-grace.png" alt="Midnight Grace Dress" class="bs-img" /></div>
+              <h3 class="bs-name">Midnight Grace Dress</h3>
+              <p class="bs-price">Rp700.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=crimson-empress-cheongsam-set" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="assets/images/prod-crimson-empress.jpg" alt="Crimson Empress Cheongsam Set" class="bs-img" /></div>
+              <h3 class="bs-name">Crimson Empress Cheongsam Set</h3>
+              <p class="bs-price">Rp900.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=blossom-pearl-qipao-dress" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="assets/images/prod-blossom-pearl.jpg" alt="Blossom Pearl Qipao Dress" class="bs-img" /></div>
+              <h3 class="bs-name">Blossom Pearl Qipao Dress</h3>
+              <p class="bs-price">Rp800.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=midnight-siren-gown" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="assets/images/prod-midnight-siren.jpg" alt="Midnight Siren Gown" class="bs-img" /></div>
+              <h3 class="bs-name">Midnight Siren Gown</h3>
+              <p class="bs-price">Rp1.000.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=rose-pearl-evening-gown" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="assets/images/prod-rose-pearl.png" alt="Rose Pearl Evening Gown" class="bs-img" /></div>
+              <h3 class="bs-name">Rose Pearl Evening Gown</h3>
+              <p class="bs-price">Rp950.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=ivory-tweed-cropped-blazer" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="Katalog/SIgnature/Blazzer/Blazer_01.png" alt="Ivory Tweed Cropped Blazer" class="bs-img" /></div>
+              <h3 class="bs-name">Ivory Tweed Cropped Blazer</h3>
+              <p class="bs-price">Rp700.000</p>
+            </a>
+          </article>
+          <article class="bs-card">
+            <a href="detail.html?produk=crimson-peony-kimono-dress" class="bs-card-link">
+              <div class="bs-img-wrap"><img src="Katalog/Japanese/Kimono/Crimson%20Peony%20Kimono%20Dress.png" alt="Crimson Peony Kimono Dress" class="bs-img" /></div>
+              <h3 class="bs-name">Crimson Peony Kimono Dress</h3>
+              <p class="bs-price">Rp800.000</p>
+            </a>
+          </article>
+        </div>
+        <button type="button" class="bs-arrow next" aria-label="Berikutnya" onclick="slideBestSeller(1)">&#8250;</button>
+      </div>
+
+      <div class="collection-footer">
+        <a href="belanja.html" class="btn-explore-collection">Lihat Semua Busana</a>
+      </div>
+    </div>
+
   </section>
 
   <section class="value-badges-section">
@@ -423,6 +497,12 @@
         toast.classList.add('show');
         setTimeout(() => toast.classList.remove('show'), 2500);
       }
+    }
+
+function slideBestSeller(dir) {
+      const slider = document.getElementById('best-seller-slider');
+      if (!slider) return;
+      slider.scrollBy({ left: dir * slider.clientWidth, top: 0, behavior: 'smooth' });
     }
 
     function shopThisLook() {
