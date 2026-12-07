@@ -1110,7 +1110,7 @@ body {
 }
 
 .story-hero-full {
-  background-image: linear-gradient(rgba(17, 17, 17, 0.45), rgba(17, 17, 17, 0.45)), url('../images/our-story-banner.jpg');
+  background-color: #111111;
   background-size: cover;
   background-position: center;
   text-align: center;
