@@ -1,5 +1,5 @@
 // Maison Reine product catalog (shared by detail.html and keranjang.html)
-window.MAISON_WA = '62882007282358';
+window.MAISON_WA = '123456789';
 window.MAISON_PRODUCTS = [
   { slug: "noir-elegance-dress", name: "Noir Elegance Dress", price: 850000, collection: "signature", image: "assets/images/prod-noir-elegance.jpg", desc: "Gaun hitam klasik dengan siluet anggun yang memanjangkan tubuh. Pilihan tepat untuk acara malam formal.", bestSeller: true },
   { slug: "midnight-grace-dress", name: "Midnight Grace Dress", price: 700000, collection: "signature", image: "assets/images/prod-midnight-grace.png", desc: "Gaun biru gelap yang lembut dan tenang, nyaman dipakai seharian namun tetap terlihat istimewa.", bestSeller: true },

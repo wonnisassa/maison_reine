@@ -1140,6 +1140,14 @@ body {
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
 }
 
+.story-hero-full.story-hero-full--journal {
+  background-image: linear-gradient(rgba(17, 17, 17, 0.45), rgba(17, 17, 17, 0.45)), url('../images/banner-journal.png');
+}
+
+.story-hero-full.story-hero-full--care {
+  background-image: linear-gradient(rgba(17, 17, 17, 0.45), rgba(17, 17, 17, 0.45)), url('../images/banner-client-care.png');
+}
+
 .story-page-title {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 52px;
