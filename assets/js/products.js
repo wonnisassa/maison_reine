@@ -63,6 +63,9 @@ window.MAISON_PRODUCTS = [
   { slug: "ivory-wisteria-kimono", name: "Ivory Wisteria Kimono", price: 800000, collection: "japanese", image: "Katalog/Japanese/Kimono/Ivory%20Wisteria%20Kimono.png", desc: "Kimono gading bermotif wisteria, lembut dan tenang dengan keindahan khas Jepang." },
   { slug: "midnight-crane-kimono", name: "Midnight Crane Kimono", price: 800000, collection: "japanese", image: "Katalog/Japanese/Kimono/Midnight%20Crane%20Kimono%20Catalog%20Piece.png", desc: "Kimono gelap bermotif burung bangau, elegan dengan sentuhan malam yang misterius." },
   { slug: "sakura-harmony-kimono", name: "Sakura Harmony Kimono", price: 800000, collection: "japanese", image: "Katalog/Japanese/Kimono/Sakura%20Harmony%20Kimono%20Catalog-1.png", desc: "Kimono bermotif sakura yang harmonis, lembut dan anggun khas musim semi Jepang." },
+  { slug: "ivory-silk-scarf", name: "Ivory Silk Scarf", price: 350000, collection: "signature", image: "assets/images/prod-ivory-silk-scarf.png", desc: "Syal sutra gading dengan pinggiran gulung tangan, lembut dan ringan, mudah dipadukan dengan blazer maupun gaun." },
+  { slug: "champagne-silk-scarf", name: "Champagne Silk Scarf", price: 450000, collection: "exclusive", image: "assets/images/prod-champagne-silk-scarf.png", desc: "Syal sutra champagne dengan kilau lembut dan motif halus, manis untuk acara siang maupun malam." },
+  { slug: "sakura-silk-scarf", name: "Sakura Silk Scarf", price: 450000, collection: "japanese", image: "assets/images/prod-sakura-silk-scarf.png", desc: "Syal sutra blush bermotif bunga sakura, perpaduan lembut antara Kyoto dan Paris." },
 ];
 window.formatRp = function (n) { return 'Rp' + n.toLocaleString('id-ID'); };
 window.formatPrice = function (p) { return window.formatRp(p.price); };
