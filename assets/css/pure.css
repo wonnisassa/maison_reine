@@ -1109,6 +1109,37 @@ body {
   margin-bottom: 50px;
 }
 
+.story-hero-full {
+  background-image: linear-gradient(rgba(17, 17, 17, 0.45), rgba(17, 17, 17, 0.45)), url('../images/our-story-banner.jpg');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 150px 24px 130px;
+  min-height: 560px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-hero-full .section-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+}
+
+.story-hero-full .story-page-title {
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.story-hero-full .story-page-subtitle {
+  color: #f3ead9;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
 .story-page-title {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 52px;
@@ -1156,16 +1187,42 @@ body {
   color: var(--color-gold);
 }
 
-.story-image-showcase {
+.story-narrow {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
   width: 100%;
-  border-radius: 4px;
-  overflow: hidden;
-  box-shadow: 0 12px 35px rgba(0,0,0,0.06);
 }
 
-.story-banner-img {
+.story-divider {
+  width: 64px;
+  height: 1px;
+  background-color: var(--color-gold);
+  margin: 0 auto;
+}
+
+.story-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: stretch;
+}
+
+.story-split .story-text-block {
+  justify-content: center;
+}
+
+.story-split-media {
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 4px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+.story-split-media img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
 
@@ -1804,6 +1861,28 @@ body {
 
   .story-pillars-grid {
     grid-template-columns: 1fr;
+  }
+
+  .story-hero-full {
+    padding: 90px 20px 80px;
+    min-height: 420px;
+  }
+
+  .story-hero-full .story-page-title {
+    font-size: 38px;
+  }
+
+  .story-split {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .story-split-media {
+    min-height: 0;
+  }
+
+  .story-split-media img {
+    height: auto;
   }
 }
 
